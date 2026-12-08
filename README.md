@@ -1,5 +1,7 @@
 # Reviewer
 
+> **Deprecated (2026-12-08).** No longer maintained; this repository is archived. Blitz for Mac lives on at blitz-mac.com.
+
 AI agent that role-plays as an Apple App Store Reviewer. Catches rejections before Apple does.
 
 ## What It Does
